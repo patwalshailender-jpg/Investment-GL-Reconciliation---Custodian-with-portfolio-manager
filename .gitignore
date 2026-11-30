@@ -1,0 +1,17 @@
+# Never commit real fund data or outputs
+data/
+input/
+output/
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.pdf
+*.zip
+!sample_data/*.csv
+!examples/sample_reconciliation.xlsx
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env

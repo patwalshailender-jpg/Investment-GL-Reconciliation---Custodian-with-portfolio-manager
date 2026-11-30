@@ -1,0 +1,9 @@
+{
+  "name": "investment-gl-reconciliation",
+  "displayName": "Investment / GL Reconciliation",
+  "version": "1.0.0",
+  "description": "Month-end reconciliation of custodian or investment system holdings against the General Ledger, with materiality-based break flagging and an Excel working paper.",
+  "author": { "name": "Shailender Patwal" },
+  "license": "MIT",
+  "keywords": ["reconciliation", "custodian", "general-ledger", "pension-fund", "investment", "month-end", "audit"]
+}
